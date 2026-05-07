@@ -1,4 +1,4 @@
-## CICLO 1
+## 🔄 CICLO 1
 
 Coordinador/a (Scrum Master) -> Daniel Zabala
 
@@ -13,7 +13,7 @@ Desarrollador/a de la Aplicación -> Joaquín López y Daniel Zabala
 Desarrollador/a Web e Infraestructura -> Joaquín López y Daniel Zabala
 
 
-## CICLO 2
+## 🔄 CICLO 2
 
 Coordinador/a (Scrum Master) -> Joaquín López
 
@@ -28,7 +28,7 @@ Desarrollador/a de la Aplicación -> Joaquín López y Daniel Zabala
 Desarrollador/a Web e Infraestructura -> Joaquín López y Daniel Zabala
 
 
-## CICLO 3
+## 🔄 CICLO 3
 
 Coordinador/a (Scrum Master) -> Rubén Ortiz
 
@@ -43,7 +43,7 @@ Desarrollador/a de la Aplicación -> Joaquín López y Daniel Zabala
 Desarrollador/a Web e Infraestructura -> Joaquín López y Daniel Zabala
 
 
-## CICLO 4
+## 🔄 CICLO 4
 
 Coordinador/a (Scrum Master) -> Mario Revilla
 
